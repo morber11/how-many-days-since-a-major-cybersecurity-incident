@@ -29,6 +29,7 @@ export const COMPANY = {
     CIA: "CIA",
     CITY_OF_OSAKA: "City of Osaka",
     COLDCARD: "Coldcard",
+    COLLEGE_BOARD: "College Board",
     COLORADO_STATE_GOVERNMENT: "Colorado state government",
     CONNECTWISE: "ConnectWise",
     CONSTRUCTION_INDUSTRY_COUNCIL: "Construction Industry Council",
@@ -76,6 +77,7 @@ export const COMPANY = {
     MYDR: "MyDr",
     N_ABLE: "N-able",
     NETSCALAR: "NetScalar",
+    NEW_BALANCE_JAPAN: "New Balance Japan",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -146,6 +148,13 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-11-29",
+        title: "New Balance Japan suffers breach exposing 3.7 million customer records",
+        company: COMPANY.NEW_BALANCE_JAPAN,
+        description: "A third-party data breach exposed 3.74 million customer records from its online store",
+        sourceUrl: "https://web.archive.org/web/20261129152543/https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    },
+    {
         date: "2026-11-28",
         title: "Cyber incident disrupts services for Pacific Blue Cross members",
         company: COMPANY.PACIFIC_BLUE_CROSS,
@@ -165,6 +174,13 @@ export const incidents: Incident[] = [
         company: COMPANY.CONSTRUCTION_INDUSTRY_COUNCIL,
         description: "The personal data of some 500,000 registered construction workers was potentially exposed after unauthorized access was discovered on the Construction Industry Council app server. The information that may have been accessed includes names, dates of birth and ID numbers",
         sourceUrl: "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/", // TODO: archive manually
+    },
+    {
+        date: "2026-11-28",
+        title: "College Board confirms data breach after unauthorized password changes",
+        company: COMPANY.COLLEGE_BOARD,
+        description: "Threat actors gained access to its account registration and financial aid application systems after students reported unexpected password changes",
+        sourceUrl: "https://web.archive.org/web/20261129155908/https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     },
     {
         date: "2026-11-27",
