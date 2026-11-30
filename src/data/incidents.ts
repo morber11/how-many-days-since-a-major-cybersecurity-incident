@@ -34,10 +34,12 @@ export const COMPANY = {
     CONSTRUCTION_INDUSTRY_COUNCIL: "Construction Industry Council",
     CREDIT_MUTUEL_ARKEA: "Crédit Mutuel Arkéa",
     CSC_TELECOM: "CSC Telecom",
+    CZECHIA: "Czechia",
     DAHUA: "Dahua",
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
     DHS: "DHS",
     DIGICERT: "DigiCert",
+    DWP_DEPARTMENT_FOR_WORK_AND_PENSIONS: "UK Department for Work and Pensions",
     EDUCATIONAL_TESTING_SERVICE: "Educational Testing Service",
     EMUDHRA: "eMudhra",
     ENGIE: "ENGIE",
@@ -60,6 +62,7 @@ export const COMPANY = {
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
     IRIS_OHYAMA: "Iris Ohyama",
+    JERA: "JERA",
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
@@ -76,6 +79,7 @@ export const COMPANY = {
     MYDR: "MyDr",
     N_ABLE: "N-able",
     NETSCALAR: "NetScalar",
+    NEW_BALANCE_JAPAN: "New Balance Japan",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -145,6 +149,34 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-11-30",
+        title: "Japan's JERA power company says it was hacked",
+        company: COMPANY.JERA,
+        description: "JERA, Japan's largest power generation company, confirmed that an unauthorized party accessed its systems",
+        sourceUrl: "https://web.archive.org/web/20261130134357/https://therecord.media/japan-jera-cyberattack-energy",
+    },
+    {
+        date: "2026-11-30",
+        title: "Czechia suspends government portals and digital ID service after cyberattack",
+        company: COMPANY.CZECHIA,
+        description: "Czech authorities took three major digital government services offline over the weekend following an attempted cyberattack",
+        sourceUrl: "https://therecord.media/czechia-cyberattack-europe-hackers", // TODO: archive manually
+    },
+    {
+        date: "2026-11-30",
+        title: "UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+        company: COMPANY.DWP_DEPARTMENT_FOR_WORK_AND_PENSIONS,
+        description: "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack",
+        sourceUrl: "https://web.archive.org/web/20261130083157/https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+    },
+    {
+        date: "2026-11-29",
+        title: "New Balance Japan suffers breach exposing 3.7 million customer records",
+        company: COMPANY.NEW_BALANCE_JAPAN,
+        description: "New Balance Japan says up to 3.74 million customer records from its online store were exposed after an attacker gained unauthorized access to KARTE, a service run by Japanese software company PLAID",
+        sourceUrl: "https://web.archive.org/web/20261130193540/https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    },
     {
         date: "2026-11-28",
         title: "Cyber incident disrupts services for Pacific Blue Cross members",
