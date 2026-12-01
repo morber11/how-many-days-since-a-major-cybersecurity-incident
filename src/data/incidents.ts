@@ -18,7 +18,9 @@ export const COMPANY = {
     BINANCE: "Binance",
     BOSTON_SCIENTIFIC: "Boston Scientific",
     BRAZILIAN_GOVERNMENT: "Brazilian Government",
+    BUDA: "Buda",
     BURGER_KING_JAPAN: "Burger King Japan",
+    CANADA_GLOBAL_AFFAIRS: "Global Affairs Canada",
     CAPCOM: "Capcom",
     CENTERPOINT_ENERGY: "CenterPoint Energy",
     CERT_POLSKA: "CERT Polska",
@@ -39,6 +41,7 @@ export const COMPANY = {
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
     DHS: "DHS",
     DIGICERT: "DigiCert",
+    EASYDNS: "easyDNS",
     EDUCATIONAL_TESTING_SERVICE: "Educational Testing Service",
     EMUDHRA: "eMudhra",
     ENGIE: "ENGIE",
@@ -61,6 +64,7 @@ export const COMPANY = {
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
     IRIS_OHYAMA: "Iris Ohyama",
+    JERA: "JERA",
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
@@ -148,11 +152,39 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-01",
+        title: "Hackers exfiltrate data from Japanese power giant JERA",
+        company: COMPANY.JERA,
+        description: "Japan's largest power producer confirms hackers stole 400 records potentially including email addresses and business partner information",
+        sourceUrl: "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-01",
+        title: "Hackers breach Canada's military export permit system",
+        company: COMPANY.CANADA_GLOBAL_AFFAIRS,
+        description: "A breach of Canada's online system for military and strategic export permits was uncovered during weeks of unauthorized activity on federal networks. Global Affairs Canada took the New Export Controls Online system offline and restored it on Saturday",
+        sourceUrl: "https://web.archive.org/web/20261201072006/https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    },
+    {
         date: "2026-11-30",
         title: "UK confirms AI-enabled cyberattack on Department for Work and Pensions",
         company: COMPANY.UK_GOVERNMENT,
         description: "British Prime Minister Andy Burnham told lawmakers that a cyberattack which hit the welfare department was a serious incident enabled by artificial intelligence",
         sourceUrl: "https://web.archive.org/web/20261201054352/https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+    },
+    {
+        date: "2026-11-30",
+        title: "easyDNS breach exposes customer AWS keys and mail password hashes",
+        company: COMPANY.EASYDNS,
+        description: "A breach at easyDNS exposed customer AWS keys along with contact data and password hashes from its easyMail service. The company reported an unauthorized login to its AWS account and misuse of stored keys",
+        sourceUrl: "https://web.archive.org/web/20261201114308/https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+    },
+    {
+        date: "2026-11-30",
+        title: "Buda crypto exchange says hacker accessed 190K customers' data by guessing a password",
+        company: COMPANY.BUDA,
+        description: "Latin American crypto exchange Buda disclosed that an attacker gained access to billing data belonging to 190,000 customers after guessing the password to its accounting platform. The unauthorized access occurred and was stopped on November 19",
+        sourceUrl: "https://databreaches.net/2026/11/30/buda-crypto-exchange-says-hacker-accessed-190k-customers-data-by-guessing-a-password/", // TODO: archive manually
     },
     {
         date: "2026-11-29",
@@ -188,6 +220,13 @@ export const incidents: Incident[] = [
         company: COMPANY.COLLEGE_BOARD,
         description: "The nonprofit behind the SAT and AP exams confirmed that threat actors gained access to its account registration and financial aid application systems. The attack disrupted platforms during college application season after students reported unexpected password changes",
         sourceUrl: "https://web.archive.org/web/20261201112853/https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    },
+    {
+        date: "2026-11-28",
+        title: "Boston Scientific data breach exposes personal information via voice phishing attack",
+        company: COMPANY.BOSTON_SCIENTIFIC,
+        description: "Boston Scientific confirmed a voice phishing intrusion exposed personal and medical-related data from its cloud-based IT business applications. The company began sending breach notices to individuals across multiple U.S. states after filing a notification with the California Attorney General on November 25",
+        sourceUrl: "https://databreaches.net/2026/11/28/boston-scientific-data-breach-hackers-steal-personal-information-via-voice-phishing-attack/", // TODO: archive manually
     },
     {
         date: "2026-11-27",
