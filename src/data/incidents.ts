@@ -29,6 +29,7 @@ export const COMPANY = {
     CIA: "CIA",
     CITY_OF_OSAKA: "City of Osaka",
     COLDCARD: "Coldcard",
+    COLLEGE_BOARD: "College Board",
     COLORADO_STATE_GOVERNMENT: "Colorado state government",
     CONNECTWISE: "ConnectWise",
     CONSTRUCTION_INDUSTRY_COUNCIL: "Construction Industry Council",
@@ -76,6 +77,7 @@ export const COMPANY = {
     MYDR: "MyDr",
     N_ABLE: "N-able",
     NETSCALAR: "NetScalar",
+    NEW_BALANCE_JAPAN: "New Balance Japan",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -146,6 +148,20 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-11-30",
+        title: "UK confirms AI-enabled cyberattack on Department for Work and Pensions",
+        company: COMPANY.UK_GOVERNMENT,
+        description: "British Prime Minister Andy Burnham told lawmakers that a cyberattack which hit the welfare department was a serious incident enabled by artificial intelligence",
+        sourceUrl: "https://web.archive.org/web/20261201054352/https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+    },
+    {
+        date: "2026-11-29",
+        title: "New Balance Japan breach exposes 3.7 million customer records",
+        company: COMPANY.NEW_BALANCE_JAPAN,
+        description: "The retailer announced a third-party data breach that exposed 3.74 million customer records from its official online store. The incident occurred after an attacker gained unauthorized access to KARTE, a service run by Japanese software company PLAID",
+        sourceUrl: "https://web.archive.org/web/20261201112851/https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+    },
+    {
         date: "2026-11-28",
         title: "Cyber incident disrupts services for Pacific Blue Cross members",
         company: COMPANY.PACIFIC_BLUE_CROSS,
@@ -165,6 +181,13 @@ export const incidents: Incident[] = [
         company: COMPANY.CONSTRUCTION_INDUSTRY_COUNCIL,
         description: "The personal data of some 500,000 registered construction workers was potentially exposed after unauthorized access was discovered on the Construction Industry Council app server. The information that may have been accessed includes names, dates of birth and ID numbers",
         sourceUrl: "https://databreaches.net/2026/11/28/hk-app-breach-may-expose-500000-construction-workers/", // TODO: archive manually
+    },
+    {
+        date: "2026-11-28",
+        title: "College Board confirms data breach on registration and financial aid platforms",
+        company: COMPANY.COLLEGE_BOARD,
+        description: "The nonprofit behind the SAT and AP exams confirmed that threat actors gained access to its account registration and financial aid application systems. The attack disrupted platforms during college application season after students reported unexpected password changes",
+        sourceUrl: "https://web.archive.org/web/20261201112853/https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
     },
     {
         date: "2026-11-27",
