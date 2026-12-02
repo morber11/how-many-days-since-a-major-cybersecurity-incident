@@ -16,6 +16,7 @@ export const COMPANY = {
     BEGET: "Beget",
     BELL_CANADA: "Bell Canada",
     BINANCE: "Binance",
+    BORDEAUX_UNIVERSITY_HOSPITAL: "Bordeaux University Hospital",
     BOSTON_SCIENTIFIC: "Boston Scientific",
     BRAZILIAN_GOVERNMENT: "Brazilian Government",
     BUDA: "Buda",
@@ -164,6 +165,20 @@ export const incidents: Incident[] = [
         company: COMPANY.CANADA_GLOBAL_AFFAIRS,
         description: "A breach of Canada's online system for military and strategic export permits was uncovered during weeks of unauthorized activity on federal networks. Global Affairs Canada took the New Export Controls Online system offline and restored it on Saturday",
         sourceUrl: "https://web.archive.org/web/20261201072006/https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+    },
+    {
+        date: "2026-12-01",
+        title: "Bordeaux University Hospital confirms patient-record data stolen in cyberattack",
+        company: COMPANY.BORDEAUX_UNIVERSITY_HOSPITAL,
+        description: "CHU de Bordeaux said attackers accessed and took approximately 30 gigabytes of data after a malicious intrusion discovered on November 23",
+        sourceUrl: "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-01",
+        title: "Cyberattacks disrupt government systems in Illinois and Alabama",
+        company: COMPANY.MULTIPLE,
+        description: "Cook County's circuit court in Illinois faced a cyberattack and subsequent disruptions, and Alabama's state pension system had to take its site offline",
+        sourceUrl: "https://web.archive.org/web/20261201190949/https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
     },
     {
         date: "2026-11-30",
