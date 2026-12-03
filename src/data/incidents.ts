@@ -1,6 +1,7 @@
 // for well known companies we want to have a consistent name across incidents
 // run npm `run sort` to sort automatically
 export const COMPANY = {
+    ACCENTURE: "Accenture",
     ACCESS_DENTAL: "Access Dental",
     AGENCE_FRANCE_PRESSE: "Agence France-Presse",
     AHOLD_DELHAIZE: "Ahold Delhaize",
@@ -55,6 +56,7 @@ export const COMPANY = {
     FLORIDA_DEPARTMENT_OF_EDUCATION: "Florida Department of Education",
     FOSS: "FOSS",
     FOSS_JQWIK: "FOSS/jqwik",
+    FOXCONN: "Foxconn",
     FRAMEWORK: "Framework",
     FRENCH_NATIONAL_BLOOD_SERVICE: "French national blood service",
     FUGAKU: "Fugaku supercomputer (RIKEN)",
@@ -88,13 +90,16 @@ export const COMPANY = {
     NITORI: "Nitori",
     NORTH_KOREA_HACKERS: "North Korean hackers",
     NOTION: "Notion",
+    OMNI_INSURANCE: "Omni Insurance",
     ONEPASSWORD: "1Password",
     OPTIMIZELY: "Optimizely",
     ORIGIN_ENERGY: "Origin Energy",
+    OSAIC_WEALTH: "Osaic Wealth",
     PACIFIC_BLUE_CROSS: "Pacific Blue Cross",
     PHP: "PHP",
     POLISH_GOVERNMENT: "Polish Government",
     POLYMARKET: "Polymarket",
+    PROLIANCE_SURGEONS: "Proliance Surgeons",
     QUBOLE: "Qubole",
     QUEST_DIAGNOSTICS: "Quest Diagnostics",
     RACKSPACE: "Rackspace",
@@ -152,6 +157,41 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-02",
+        title: "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        company: COMPANY.OSAIC_WEALTH,
+        description: "Hackers accessed names, Social Security numbers, account numbers, and other sensitive information during the breach at the independent broker-dealer and investment adviser",
+        sourceUrl: "https://web.archive.org/web/20261202225656/https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    },
+    {
+        date: "2026-12-02",
+        title: "Foxconn confirms security breach after hackers demand $15 million",
+        company: COMPANY.FOXCONN,
+        description: "The electronics manufacturing giant confirmed a breach after threat actor WhiteArmor claimed to have stolen 55 gigabytes of data and demanded a $15 million ransom",
+        sourceUrl: "https://web.archive.org/web/20261202195559/https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    },
+    {
+        date: "2026-12-02",
+        title: "Accenture confirms breach after ransomware group claims attack",
+        company: COMPANY.ACCENTURE,
+        description: "The technology company confirmed a cybersecurity breach following a claim by a ransomware gang about stolen data",
+        sourceUrl: "https://web.archive.org/web/20261203074504/https://therecord.media/accenture-foxconn-ransomware-cyber",
+    },
+    {
+        date: "2026-12-02",
+        title: "Proliance Surgeons data breach affects 1.69 million people",
+        company: COMPANY.PROLIANCE_SURGEONS,
+        description: "A breach claimed by Payouts King affected 1.69 million people at the healthcare provider",
+        sourceUrl: "https://web.archive.org/web/20261203074504/https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+    },
+    {
+        date: "2026-12-02",
+        title: "Omni Insurance data breach affects 1.49 million people",
+        company: COMPANY.OMNI_INSURANCE,
+        description: "Omni Insurance reported that 1.49 million individuals were impacted by a data breach at the company",
+        sourceUrl: "https://web.archive.org/web/20261203074504/https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+    },
     {
         date: "2026-12-01",
         title: "Hackers exfiltrate data from Japanese power giant JERA",
