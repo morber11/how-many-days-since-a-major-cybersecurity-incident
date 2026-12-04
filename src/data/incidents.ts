@@ -43,6 +43,7 @@ export const COMPANY = {
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
     DHS: "DHS",
     DIGICERT: "DigiCert",
+    DOORDASH: "DoorDash",
     EASYDNS: "easyDNS",
     EDUCATIONAL_TESTING_SERVICE: "Educational Testing Service",
     EMUDHRA: "eMudhra",
@@ -134,6 +135,7 @@ export const COMPANY = {
     VARIOUS: "Various",
     VIDEOSTRONG: "Videostrong Technology",
     WIRELESS_TELEGRAPH_AND_SIGNAL_COMPANY: "The Wireless Telegraph & Signal Company",
+    WOOLWORTHS: "Woolworths",
     WORKOS: "WorkOS",
     WYNDHAM: "Wyndham",
     YORK_UNIVERSITY: "York University",
@@ -157,6 +159,34 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-04",
+        title: "Woolworths discloses data breach affecting up to 14 million Australians",
+        company: COMPANY.WOOLWORTHS,
+        description: "Attackers accessed a customer database containing the personal information of up to 14 million Australians. Woolworths Group is the largest supermarket chain in Australia and New Zealand",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-04",
+        title: "DoorDash discloses data breach caused by AI-powered cyberattack",
+        company: COMPANY.DOORDASH,
+        description: "Threat actors used automated AI tools to breach DoorDash systems and steal customer information. The attackers accessed names, email addresses, phone numbers, and delivery locations",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-04",
+        title: "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails",
+        company: COMPANY.MULTIPLE,
+        description: "An Iran-linked hacking group called Handala Team stole data about inmates in several US states. The group used jail computer tablets to send bomb threats to multiple jails",
+        sourceUrl: "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-03",
+        title: "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+        company: COMPANY.MULTIPLE,
+        description: "Hackers registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. The ongoing device code phishing campaign targeted cloud identities at scale",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/", // TODO: archive manually
+    },
     {
         date: "2026-12-02",
         title: "Osaic Wealth data breach impacts personal info of 3.3 million people",
