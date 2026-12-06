@@ -163,6 +163,8 @@ export const incidents: Incident[] = [
         date: "2026-12-04",
         title: "Woolworths discloses data breach affecting up to 14 million Australians",
         company: COMPANY.WOOLWORTHS,
+        description: "The largest supermarket chain in Australia and New Zealand confirmed that attackers gained unauthorized access to a customer database containing personal records",
+        sourceUrl: "https://web.archive.org/web/20261205122904/https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
         description: "Attackers accessed a customer database containing the personal information of up to 14 million Australians. Woolworths Group is the largest supermarket chain in Australia and New Zealand",
         sourceUrl: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", // TODO: archive manually
     },
@@ -170,6 +172,8 @@ export const incidents: Incident[] = [
         date: "2026-12-04",
         title: "DoorDash discloses data breach caused by AI-powered cyberattack",
         company: COMPANY.DOORDASH,
+        description: "Threat actors used automated AI tools to access customer contact information including names, email addresses, phone numbers, and delivery locations. The company stated that attackers did not gain access to passwords, full bank account details, or payment card information",
+        sourceUrl: "https://web.archive.org/web/20261205154518/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
         description: "Threat actors used automated AI tools to breach DoorDash systems and steal customer information. The attackers accessed names, email addresses, phone numbers, and delivery locations",
         sourceUrl: "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/", // TODO: archive manually
     },
