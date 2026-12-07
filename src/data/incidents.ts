@@ -66,6 +66,7 @@ export const COMPANY = {
     GMO_INTERNET_GROUP: "GMO Internet Group",
     GREIZ_HOSPITAL: "Greiz-Ronneburg District Hospital",
     GSKILL: "G.SKILL",
+    HASHICORP: "HashiCorp",
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
     IRIS_OHYAMA: "Iris Ohyama",
@@ -76,6 +77,7 @@ export const COMPANY = {
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
     LEGOLAND: "Legoland",
+    LG_ENERGY_SOLUTION: "LG Energy Solution",
     MAERSK: "Maersk",
     MASTRA: "Mastra",
     MCKESSON: "McKesson",
@@ -102,6 +104,7 @@ export const COMPANY = {
     PHP: "PHP",
     POLISH_GOVERNMENT: "Polish Government",
     POLYMARKET: "Polymarket",
+    PRINCIPAL_FINANCIAL_GROUP: "Principal Financial Group",
     PROLIANCE_SURGEONS: "Proliance Surgeons",
     QUBOLE: "Qubole",
     QUEST_DIAGNOSTICS: "Quest Diagnostics",
@@ -127,6 +130,7 @@ export const COMPANY = {
     TSMC: "TSMC",
     UBER: "Uber",
     UK_GOVERNMENT: "UK Government",
+    UNHCR: "UNHCR",
     UNIVERSITY_OF_COPENHAGEN: "University of Copenhagen",
     UNM_HEALTH: "UNM Health",
     US_AIR_FORCE: "US Air Force",
@@ -161,6 +165,34 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-07",
+        title: "Cyberattack forces LG Energy Solution to halt manufacturing operations worldwide",
+        company: COMPANY.LG_ENERGY_SOLUTION,
+        description: "The South Korean battery maker halted production across its global manufacturing network following a cyberattack. The company has begun gradually resuming operations, restarting seven of its 15 manufacturing facilities",
+        sourceUrl: "https://web.archive.org/web/20261207131027/https://therecord.media/lg-energy-cyberattack-factories",
+    },
+    {
+        date: "2026-12-07",
+        title: "HashiCorp GitHub breach exposes software release signing keys",
+        company: COMPANY.HASHICORP,
+        description: "Hackers compromised two bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers. The breach likely exposed release-signing credentials used to publish software",
+        sourceUrl: "https://web.archive.org/web/20261207182628/https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    },
+    {
+        date: "2026-12-07",
+        title: "UN Refugee Agency data breach affects 660,000 people across 11 countries",
+        company: COMPANY.UNHCR,
+        description: "A vulnerability in the Integrated Refugee Health Information System platform exposed personal records of 660,000 people across at least 11 countries. Stolen data includes names, email, employment details, and information about health and care received",
+        sourceUrl: "https://web.archive.org/web/20261207163108/https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+    },
+    {
+        date: "2026-12-06",
+        title: "Principal Financial Group takes systems offline following security breach",
+        company: COMPANY.PRINCIPAL_FINANCIAL_GROUP,
+        description: "The insurance giant took all of its systems offline after suffering a cyberattack, causing customer service disruptions over several days. The company provides retirement plans, insurance, and investment management services to approximately 83 million customers worldwide",
+        sourceUrl: "https://web.archive.org/web/20261207080947/https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    },
     {
         date: "2026-12-04",
         title: "Woolworths discloses data breach affecting up to 14 million Australians",
