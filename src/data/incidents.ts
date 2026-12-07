@@ -65,6 +65,7 @@ export const COMPANY = {
     GITHUB: "Github (Microsoft)",
     GMO_INTERNET_GROUP: "GMO Internet Group",
     GREIZ_HOSPITAL: "Greiz-Ronneburg District Hospital",
+    GSKILL: "G.SKILL",
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
     IRIS_OHYAMA: "Iris Ohyama",
@@ -81,6 +82,7 @@ export const COMPANY = {
     META: "Meta (Facebook)",
     MICROSOFT: "Microsoft",
     MINNESOTA_WATER_SYSTEMS: "Minnesota Water Systems",
+    MONASH_IVF_GROUP: "Monash IVF Group",
     MULTIPLE: "Multiple",
     MYDR: "MyDr",
     N_ABLE: "N-able",
@@ -183,6 +185,20 @@ export const incidents: Incident[] = [
         company: COMPANY.MULTIPLE,
         description: "An Iran-linked hacking group called Handala Team stole data about inmates in several US states. The group used jail computer tablets to send bomb threats to multiple jails",
         sourceUrl: "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-04",
+        title: "G.SKILL website hacked to distribute malware in software downloads",
+        company: COMPANY.GSKILL,
+        description: "Threat actors modified download links on the computer accessory manufacturer's official website to deliver files that act as a backdoor on Windows devices",
+        sourceUrl: "https://web.archive.org/web/20261206124518/https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    },
+    {
+        date: "2026-12-04",
+        title: "Monash IVF data breach exposes fertility and patient data",
+        company: COMPANY.MONASH_IVF_GROUP,
+        description: "The Australian healthcare company confirmed that cybercriminals breached its network and accessed sensitive health and fertility treatment information. Unauthorised access to its IT environment was detected between December 1 and December 2",
+        sourceUrl: "https://web.archive.org/web/20261206152621/https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
     },
     {
         date: "2026-12-03",
