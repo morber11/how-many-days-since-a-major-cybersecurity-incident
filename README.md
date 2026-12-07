@@ -2,7 +2,7 @@
 
 Pronounced *hum-duh-sam-see*
 
-Tracks how many days have passed since the last major cybersecurity incident. Manually updated via `src/data/incidents.ts`. Dates of incidents are based on when they were first reported, not the specific date they occurred
+Tracks how many days have passed since the last major cybersecurity incident. Can be manually updated via `src/data/incidents.ts` or rely on automatic discovery using `npm run discover`. Dates of incidents are based on when they were first reported, not the specific date they occurred
 
 Experimenting with Cloudflare pages + astro
 
