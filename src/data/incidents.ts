@@ -199,8 +199,6 @@ export const incidents: Incident[] = [
         company: COMPANY.WOOLWORTHS,
         description: "The largest supermarket chain in Australia and New Zealand confirmed that attackers gained unauthorized access to a customer database containing personal records",
         sourceUrl: "https://web.archive.org/web/20261205122904/https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-        description: "Attackers accessed a customer database containing the personal information of up to 14 million Australians. Woolworths Group is the largest supermarket chain in Australia and New Zealand",
-        sourceUrl: "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/", // TODO: archive manually
     },
     {
         date: "2026-12-04",
@@ -208,8 +206,6 @@ export const incidents: Incident[] = [
         company: COMPANY.DOORDASH,
         description: "Threat actors used automated AI tools to access customer contact information including names, email addresses, phone numbers, and delivery locations. The company stated that attackers did not gain access to passwords, full bank account details, or payment card information",
         sourceUrl: "https://web.archive.org/web/20261205154518/https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-        description: "Threat actors used automated AI tools to breach DoorDash systems and steal customer information. The attackers accessed names, email addresses, phone numbers, and delivery locations",
-        sourceUrl: "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/", // TODO: archive manually
     },
     {
         date: "2026-12-04",
@@ -388,10 +384,6 @@ export const incidents: Incident[] = [
     },
     {
         date: "2026-11-27",
-        title: "AFP reports cyberattack, shuts down content platform",
-        company: COMPANY.AGENCE_FRANCE_PRESSE,
-        description: "French international news agency Agence France-Presse was hit by a cyberattack, forcing it to take offline its main platform for distributing news content to media organizations worldwide. Management said it is investigating the circumstances of the cyberattack",
-        sourceUrl: "https://therecord.media/france-afp-hit-by-cyberattack", // TODO: archive manually
         title: "Cyberattack forces Agence France-Presse to take content platform offline",
         company: COMPANY.AGENCE_FRANCE_PRESSE,
         description: "French international news agency Agence France-Presse was hit by a cyberattack, forcing it to take offline one of its main platforms for distributing news content to media organizations worldwide. The agency said it was investigating the circumstances of the cyberattack",
