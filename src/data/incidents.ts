@@ -10,6 +10,7 @@ export const COMPANY = {
     ANTHROPIC: "Anthropic",
     APOLLO_GLOBAL_MANAGEMENT: "Apollo Global Management",
     AUSTRALIA_NATIONAL_HEALTHCARE_AGENCY: "Australia National Healthcare Agency",
+    AUSTRALIA_POST: "Australia Post",
     BAE_SYSTEMS: "BAE Systems",
     BAKER_TILLY: "Baker Tilly",
     BARCLAYS: "Barclays",
@@ -125,6 +126,7 @@ export const COMPANY = {
     TIMES_CAR: "Times Car",
     TOR: "Tor Project",
     TOWER_RECORDS_ONLINE: "Tower Records Online",
+    TRANSNET: "Transnet Port Terminals",
     TRANSPORT_FOR_LONDON: "Transport for London",
     TREZOR: "Trezor",
     TSMC: "TSMC",
@@ -165,6 +167,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-08",
+        title: "Australia Post discloses data breach affecting 5 million customers",
+        company: COMPANY.AUSTRALIA_POST,
+        description: "Attackers stole the data of 5 million customers and 335,000 current and former employees. Compromised information for staff included salary information and retirement fund names",
+        sourceUrl: "https://web.archive.org/web/20261208101106/https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    },
+    {
+        date: "2026-12-08",
+        title: "South Africa port operator declares Force Majeure after cyberattack",
+        company: COMPANY.TRANSNET,
+        description: "Transnet Port Terminals took the NAVIS terminal operating system offline after discovering malicious software, disrupting container terminal operations and prompting the operator to declare force majeure",
+        sourceUrl: "https://web.archive.org/web/20261208151031/https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+    },
     {
         date: "2026-12-07",
         title: "Cyberattack forces LG Energy Solution to halt manufacturing operations worldwide",
