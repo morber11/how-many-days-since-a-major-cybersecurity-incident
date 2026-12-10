@@ -3,6 +3,7 @@
 export const COMPANY = {
     ACCENTURE: "Accenture",
     ACCESS_DENTAL: "Access Dental",
+    AGCO: "AGCO",
     AGENCE_FRANCE_PRESSE: "Agence France-Presse",
     AHOLD_DELHAIZE: "Ahold Delhaize",
     AMADEUS: "Amadeus",
@@ -87,6 +88,7 @@ export const COMPANY = {
     MINNESOTA_WATER_SYSTEMS: "Minnesota Water Systems",
     MONASH_IVF_GROUP: "Monash IVF Group",
     MULTIPLE: "Multiple",
+    MUNICH_RE: "Munich Re",
     MYDR: "MyDr",
     N_ABLE: "N-able",
     NETSCALAR: "NetScalar",
@@ -96,6 +98,7 @@ export const COMPANY = {
     NITORI: "Nitori",
     NORTH_KOREA_HACKERS: "North Korean hackers",
     NOTION: "Notion",
+    NRG_ENERGY: "NRG Energy",
     OMNI_INSURANCE: "Omni Insurance",
     ONEPASSWORD: "1Password",
     OPTIMIZELY: "Optimizely",
@@ -168,6 +171,13 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-09",
+        title: "Cyberattacks hit several Munich Re Group companies",
+        company: COMPANY.MUNICH_RE,
+        description: "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised",
+        sourceUrl: "https://web.archive.org/web/20261209110139/https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+    },
+    {
         date: "2026-12-08",
         title: "Australia Post discloses data breach affecting 5 million customers",
         company: COMPANY.AUSTRALIA_POST,
@@ -180,6 +190,13 @@ export const incidents: Incident[] = [
         company: COMPANY.TRANSNET,
         description: "Transnet Port Terminals took the NAVIS terminal operating system offline after discovering malicious software, disrupting container terminal operations and prompting the operator to declare force majeure",
         sourceUrl: "https://web.archive.org/web/20261208151031/https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+    },
+    {
+        date: "2026-12-08",
+        title: "AGCO cyberattack affects PTx precision agriculture business",
+        company: COMPANY.AGCO,
+        description: "The incident disrupted manufacturing operations and delayed customer orders",
+        sourceUrl: "https://web.archive.org/web/20261209211745/https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
     },
     {
         date: "2026-12-07",
@@ -201,6 +218,13 @@ export const incidents: Incident[] = [
         company: COMPANY.UNHCR,
         description: "A vulnerability in the Integrated Refugee Health Information System platform exposed personal records of 660,000 people across at least 11 countries. Stolen data includes names, email, employment details, and information about health and care received",
         sourceUrl: "https://web.archive.org/web/20261207163108/https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+    },
+    {
+        date: "2026-12-07",
+        title: "US power giant NRG reveals customer data theft",
+        company: COMPANY.NRG_ENERGY,
+        description: "The disclosure followed claims by the LockBit ransomware group that it hacked the systems of NRG subsidiary Direct Energy",
+        sourceUrl: "https://web.archive.org/web/20261209211711/https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
     },
     {
         date: "2026-12-06",
