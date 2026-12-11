@@ -12,6 +12,7 @@ export const COMPANY = {
     APOLLO_GLOBAL_MANAGEMENT: "Apollo Global Management",
     AUSTRALIA_NATIONAL_HEALTHCARE_AGENCY: "Australia National Healthcare Agency",
     AUSTRALIA_POST: "Australia Post",
+    AVANT: "Avant",
     BAE_SYSTEMS: "BAE Systems",
     BAKER_TILLY: "Baker Tilly",
     BARCLAYS: "Barclays",
@@ -41,6 +42,7 @@ export const COMPANY = {
     CONSTRUCTION_INDUSTRY_COUNCIL: "Construction Industry Council",
     CREDIT_MUTUEL_ARKEA: "Crédit Mutuel Arkéa",
     CSC_TELECOM: "CSC Telecom",
+    CZECH_GOVERNMENT: "Czech Government",
     DAHUA: "Dahua",
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
     DHS: "DHS",
@@ -117,6 +119,7 @@ export const COMPANY = {
     RADWARE: "Radware",
     REVOLUT: "Revolut",
     RUST: "Rust",
+    RYANAIR: "Ryanair",
     RYOHIN_KEIKAKU: "Ryohin Keikaku",
     SAP: "SAP",
     SBC_MEDICAL_GROUP: "SBC Medical Group",
@@ -140,6 +143,7 @@ export const COMPANY = {
     UNIVERSITY_OF_COPENHAGEN: "University of Copenhagen",
     UNM_HEALTH: "UNM Health",
     US_AIR_FORCE: "US Air Force",
+    US_CYBER_COMMAND: "US Cyber Command",
     US_CYBERSECURITY_AND_INFRASTRUCTURE_SECURITY_AGENCY: "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
     US_DEPARTMENT_OF_AGRICULTURE: "U.S. Department of Agriculture",
     VALVE: "Valve",
@@ -171,6 +175,34 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-11",
+        title: "Avant data breach impacts close to 11 million people",
+        company: COMPANY.AVANT,
+        description: "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026",
+        sourceUrl: "https://web.archive.org/web/20261211120135/https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    },
+    {
+        date: "2026-12-11",
+        title: "Hackers reportedly breach US Cyber Command, target Pentagon",
+        company: COMPANY.US_CYBER_COMMAND,
+        description: "Unknown attackers breached the US Cyber Command, which coordinates US military cyberspace operations and defends Department of Defense networks",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-11",
+        title: "Czech government shuts down IT systems to contain cyberattack",
+        company: COMPANY.CZECH_GOVERNMENT,
+        description: "The Ministry of the Interior in Czechia took its IT systems offline as a precaution after a cyberattack described as very serious and powerful",
+        sourceUrl: "https://web.archive.org/web/20261211182654/https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+    },
+    {
+        date: "2026-12-11",
+        title: "Ryanair data breach at payment provider impacts 500,000 passengers",
+        company: COMPANY.RYANAIR,
+        description: "A data breach at third-party payment service provider APEXX exposed the personal information of approximately 500,000 passengers",
+        sourceUrl: "https://web.archive.org/web/20261211202217/https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    },
     {
         date: "2026-12-10",
         title: "Cyberattacks hit unemployment systems across at least 17 US states",
