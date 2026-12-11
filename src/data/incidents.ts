@@ -91,6 +91,7 @@ export const COMPANY = {
     MUNICH_RE: "Munich Re",
     MYDR: "MyDr",
     N_ABLE: "N-able",
+    NESTLE: "Nestlé",
     NETSCALAR: "NetScalar",
     NEW_BALANCE_JAPAN: "New Balance Japan",
     NIHON_KOTSU: "Nihon Kotsu",
@@ -170,6 +171,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-10",
+        title: "Cyberattacks hit unemployment systems across at least 17 US states",
+        company: COMPANY.MULTIPLE,
+        description: "The attacks forced at least seven states to take their unemployment portals offline following reports of hijacked claimant accounts. The U.S. Labor Department opened a criminal probe into the outages, which follow several cyberattacks involving artificial intelligence tools",
+        sourceUrl: "https://web.archive.org/web/20261210230001/https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+    },
+    {
+        date: "2026-12-10",
+        title: "Nestle confirms cyberattack impacting employee, consumer, and partner data",
+        company: COMPANY.NESTLE,
+        description: "The food and beverage giant confirmed that attackers breached its systems and accessed company data after two cybercrime groups claimed the theft of records. The company began notifying affected individuals and regulatory authorities",
+        sourceUrl: "https://web.archive.org/web/20261210141211/https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    },
     {
         date: "2026-12-09",
         title: "Cyberattacks hit several Munich Re Group companies",
