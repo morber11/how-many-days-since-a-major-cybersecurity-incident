@@ -56,6 +56,7 @@ export const COMPANY = {
     EUROPEAN_COMMISSION: "European Commission",
     FANDANGO: "Fandango",
     FBI: "FBI",
+    FENRIS_CREATIONS: "Fenris Creations",
     FIFA: "FIFA",
     FIREWORKS_AI: "Fireworks AI",
     FLORIDA_DEPARTMENT_OF_EDUCATION: "Florida Department of Education",
@@ -175,6 +176,13 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-12",
+        title: "EVE Online data breach exposes players' real-world identities",
+        company: COMPANY.FENRIS_CREATIONS,
+        description: "Icelandic video game developer Fenris Creations warned that the breach allows a threat actor to link players' in-game characters to their real-world identities",
+        sourceUrl: "https://web.archive.org/web/20261212182657/https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    },
     {
         date: "2026-12-11",
         title: "Avant data breach impacts close to 11 million people",
