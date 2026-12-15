@@ -15,6 +15,12 @@ const FEEDS: Feed[] = [
     { url: "https://databreaches.net/feed/", paged: true },
     { url: "https://techcrunch.com/category/security/feed/", paged: true },
     { url: "https://www.404media.co/rss/", paged: false },
+    { url: "https://www.theregister.com/security/headlines.atom", paged: false },
+    { url: "https://www.cyberscoop.com/feed/", paged: false },
+    { url: "https://www.csoonline.com/feed/", paged: false },
+    { url: "https://www.cybersecuritydive.com/feeds/news/", paged: false },
+    { url: "https://www.darkreading.com/rss.xml", paged: false },
+    { url: "https://arstechnica.com/security/feed/", paged: false },
 ];
 
 const MAX_PAGES = 10;
