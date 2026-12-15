@@ -88,6 +88,7 @@ export const COMPANY = {
     MASTRA: "Mastra",
     MCKESSON: "McKesson",
     META: "Meta (Facebook)",
+    METLIFE: "MetLife",
     MICROSOFT: "Microsoft",
     MINNESOTA_WATER_SYSTEMS: "Minnesota Water Systems",
     MONASH_IVF_GROUP: "Monash IVF Group",
@@ -137,6 +138,7 @@ export const COMPANY = {
     TOWER_RECORDS_ONLINE: "Tower Records Online",
     TRANSNET: "Transnet Port Terminals",
     TRANSPORT_FOR_LONDON: "Transport for London",
+    TREND_MICRO: "Trend Micro",
     TREZOR: "Trezor",
     TSMC: "TSMC",
     UBER: "Uber",
@@ -177,6 +179,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-15",
+        title: "MetLife confirms cyberattack that exposed data on employee benefits portals",
+        company: COMPANY.METLIFE,
+        description: "The insurance giant told the Securities and Exchange Commission that it took certain systems offline for several hours after discovering the incident. The company said those systems are now operational and stable",
+        sourceUrl: "https://web.archive.org/web/20261215184809/https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+    },
+    {
+        date: "2026-12-15",
+        title: "Trend Micro discloses data breach after NemesIIS attacks",
+        company: COMPANY.TREND_MICRO,
+        description: "The cybersecurity company warned that threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials",
+        sourceUrl: "https://web.archive.org/web/20261215161117/https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    },
     {
         date: "2026-12-14",
         title: "AI-powered cyberattacks breach NASA, Department of Energy, and dozens of US agencies",
