@@ -45,6 +45,7 @@ export const COMPANY = {
     CZECH_GOVERNMENT: "Czech Government",
     DAHUA: "Dahua",
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
+    DELOITTE: "Deloitte",
     DHS: "DHS",
     DIGICERT: "DigiCert",
     DOORDASH: "DoorDash",
@@ -176,6 +177,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-14",
+        title: "AI-powered cyberattacks breach NASA, Department of Energy, and dozens of US agencies",
+        company: COMPANY.MULTIPLE,
+        description: "A fresh wave of hacks hit the U.S. space agency NASA, the Department of Energy, the Patent Office, and nearly 80 other federal, state and local government agencies. Attackers exploited a newly disclosed vulnerability in Microsoft software to breach exposed servers and plant webshells",
+        sourceUrl: "https://web.archive.org/web/20261214162730/https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+    },
+    {
+        date: "2026-12-14",
+        title: "Deloitte discloses data breach affecting employee payroll info",
+        company: COMPANY.DELOITTE,
+        description: "The accounting and consulting giant is notifying employees that attackers accessed their payroll records and personal information in September. The compromised records include personal and financial information",
+        sourceUrl: "https://web.archive.org/web/20261215020148/https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    },
     {
         date: "2026-12-12",
         title: "EVE Online data breach exposes players' real-world identities",
