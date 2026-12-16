@@ -6,6 +6,7 @@ export const COMPANY = {
     AGCO: "AGCO",
     AGENCE_FRANCE_PRESSE: "Agence France-Presse",
     AHOLD_DELHAIZE: "Ahold Delhaize",
+    ALLSTATE: "Allstate",
     AMADEUS: "Amadeus",
     AMGEN: "Amgen",
     ANTHROPIC: "Anthropic",
@@ -47,6 +48,7 @@ export const COMPANY = {
     DAHUA: "Dahua",
     DEFENSE_MANPOWER_DATA_CENTER: "Defense Manpower Data Center",
     DELOITTE: "Deloitte",
+    DEUTZ: "DEUTZ",
     DHS: "DHS",
     DIGICERT: "DigiCert",
     DOORDASH: "DoorDash",
@@ -122,6 +124,7 @@ export const COMPANY = {
     RACKSPACE: "Rackspace",
     RADNET: "RadNet",
     RADWARE: "Radware",
+    REDSYS: "Redsys",
     REVOLUT: "Revolut",
     RUST: "Rust",
     RYANAIR: "Ryanair",
@@ -182,6 +185,13 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-16",
+        title: "Allstate blames service disruptions on AI-driven cyberattacks",
+        company: COMPANY.ALLSTATE,
+        description: "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on artificial intelligence-driven cyberattacks",
+        sourceUrl: "https://web.archive.org/web/20261216095212/https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    },
+    {
         date: "2026-12-15",
         title: "MetLife confirms cyberattack that exposed data on employee benefits portals",
         company: COMPANY.METLIFE,
@@ -208,6 +218,20 @@ export const incidents: Incident[] = [
         company: COMPANY.RADNET,
         description: "A report to the SEC by RadNet lists three incidents in October, November and December, each of which likely exposed patient data. The company noted that it has observed an increase in AI-assisted intrusion attempts across its systems",
         sourceUrl: "https://web.archive.org/web/20261215162523/https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+    },
+    {
+        date: "2026-12-15",
+        title: "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+        company: COMPANY.REDSYS,
+        description: "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards",
+        sourceUrl: "https://web.archive.org/web/20261216172428/https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    },
+    {
+        date: "2026-12-15",
+        title: "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+        company: COMPANY.DEUTZ,
+        description: "Hundreds of organizations were affected by a supply-chain attack that compromised the update infrastructure for SerDia, diagnostic software used for DEUTZ engines, and delivered information-stealing malware",
+        sourceUrl: "https://web.archive.org/web/20261216172417/https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
     },
     {
         date: "2026-12-14",
