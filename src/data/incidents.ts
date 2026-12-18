@@ -1,6 +1,7 @@
 // for well known companies we want to have a consistent name across incidents
 // run npm `run sort` to sort automatically
 export const COMPANY = {
+    ABBOTT: "Abbott",
     ACCENTURE: "Accenture",
     ACCESS_DENTAL: "Access Dental",
     AGCO: "AGCO",
@@ -154,6 +155,7 @@ export const COMPANY = {
     US_CYBER_COMMAND: "US Cyber Command",
     US_CYBERSECURITY_AND_INFRASTRUCTURE_SECURITY_AGENCY: "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
     US_DEPARTMENT_OF_AGRICULTURE: "U.S. Department of Agriculture",
+    US_DEPARTMENT_OF_JUSTICE: "U.S. Department of Justice",
     VALVE: "Valve",
     VANDERBILT_UNIVERSITY: "Vanderbilt University",
     VARIOUS: "Various",
@@ -183,6 +185,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-17",
+        title: "US Justice Department emergency communications system breached in cyberattack",
+        company: COMPANY.US_DEPARTMENT_OF_JUSTICE,
+        description: "Hackers compromised the system used to send emergency alerts to federal personnel in an AI-powered attack exploiting the NemesIIS vulnerability. Files copied from the databases are believed to include employees' phone numbers and text communications, and the department took the system offline",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-17",
+        title: "Abbott data breach impacts 14.5 million people",
+        company: COMPANY.ABBOTT,
+        description: "The company has started notifying individuals affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences",
+        sourceUrl: "https://web.archive.org/web/20261217110153/https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    },
     {
         date: "2026-12-15",
         title: "MetLife confirms cyberattack that exposed data on employee benefits portals",
