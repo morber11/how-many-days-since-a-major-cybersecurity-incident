@@ -4,6 +4,7 @@ export const COMPANY = {
     ABBOTT: "Abbott",
     ACCENTURE: "Accenture",
     ACCESS_DENTAL: "Access Dental",
+    ADVANCEDMD: "AdvancedMD",
     AGCO: "AGCO",
     AGENCE_FRANCE_PRESSE: "Agence France-Presse",
     AHOLD_DELHAIZE: "Ahold Delhaize",
@@ -186,6 +187,20 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-18",
+        title: "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        company: COMPANY.MULTIPLE,
+        description: "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack, while Tauron said it was investigating a data breach",
+        sourceUrl: "https://web.archive.org/web/20261219124150/https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    },
+    {
+        date: "2026-12-18",
+        title: "AdvancedMD takes healthcare software used by 65,000 providers offline over a security concern",
+        company: COMPANY.ADVANCEDMD,
+        description: "The outage disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing. The software is used by 65,000 healthcare providers across the country",
+        sourceUrl: "https://web.archive.org/web/20261219124201/https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/?sidebar=b",
+    },
     {
         date: "2026-12-17",
         title: "US Justice Department emergency communications system breached in cyberattack",
