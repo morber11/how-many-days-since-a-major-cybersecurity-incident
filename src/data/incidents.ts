@@ -73,6 +73,7 @@ export const COMPANY = {
     FULLERTON_HEALTH: "Fullerton Health",
     GITHUB: "Github (Microsoft)",
     GMO_INTERNET_GROUP: "GMO Internet Group",
+    GOVERNMENT_OF_ALBERTA: "Government of Alberta",
     GREIZ_HOSPITAL: "Greiz-Ronneburg District Hospital",
     GSKILL: "G.SKILL",
     HASHICORP: "HashiCorp",
@@ -198,6 +199,13 @@ export const incidents: Incident[] = [
         company: COMPANY.ABBOTT,
         description: "The company has started notifying individuals affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences",
         sourceUrl: "https://web.archive.org/web/20261217110153/https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    },
+    {
+        date: "2026-12-17",
+        title: "Alberta warns over 5 million residents after cyberattack exposes personal data",
+        company: COMPANY.GOVERNMENT_OF_ALBERTA,
+        description: "More than five million residents of Canada's Alberta province were warned of a cyberattack on the local government that exposed personal information. Officials confirmed that an investigation is underway to assess the full scope and impact of the intrusion into provincial information technology systems",
+        sourceUrl: "https://web.archive.org/web/20261218125833/https://therecord.media/canada-alberta-cyberattack-data",
     },
     {
         date: "2026-12-15",
