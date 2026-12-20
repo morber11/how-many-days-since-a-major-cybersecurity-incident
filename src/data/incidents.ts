@@ -85,6 +85,7 @@ export const COMPANY = {
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
+    KONAMI: "Konami",
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
     LEGOLAND: "Legoland",
@@ -187,6 +188,13 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-19",
+        title: "Konami breach impacts up to 2.24 million accounts",
+        company: COMPANY.KONAMI,
+        description: "The Japanese gaming giant disclosed that hackers accessed systems storing customer information dating back to 2003 on its Konami Style online store",
+        sourceUrl: "https://web.archive.org/web/20261220080353/https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    },
     {
         date: "2026-12-18",
         title: "Polish energy giants hit by cyberattacks disrupting gas station sales",
