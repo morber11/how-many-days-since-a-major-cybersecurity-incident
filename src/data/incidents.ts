@@ -38,6 +38,7 @@ export const COMPANY = {
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
     CITY_OF_OSAKA: "City of Osaka",
+    COINBASE: "Coinbase",
     COLDCARD: "Coldcard",
     COLLEGE_BOARD: "College Board",
     COLORADO_STATE_GOVERNMENT: "Colorado state government",
@@ -77,6 +78,7 @@ export const COMPANY = {
     GOVERNMENT_OF_ALBERTA: "Government of Alberta",
     GREIZ_HOSPITAL: "Greiz-Ronneburg District Hospital",
     GSKILL: "G.SKILL",
+    GUITAR_CENTER: "Guitar Center",
     HASHICORP: "HashiCorp",
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
@@ -188,6 +190,28 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-21",
+        title: "Coinbase data breach exposes customer KYC verification information",
+        company: COMPANY.COINBASE,
+        description: "Attackers hacked identity verification service provider AU10TIX and stole some Coinbase customers' KYC verification information. Coinbase is one of the world's largest cryptocurrency exchanges",
+        sourceUrl: "https://web.archive.org/web/20261221153921/https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+        additionalNotes: "First known breach involving Coinbase customer KYC data via a third-party identity verification provider",
+    },
+    {
+        date: "2026-12-21",
+        title: "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+        company: COMPANY.QUEST_DIAGNOSTICS,
+        description: "Hackers accessed personal information and health insurance details from the clinical laboratory's Quanum Lab Services Manager system",
+        sourceUrl: "https://web.archive.org/web/20261221135628/https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+    },
+    {
+        date: "2026-12-21",
+        title: "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+        company: COMPANY.GUITAR_CENTER,
+        description: "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data",
+        sourceUrl: "https://web.archive.org/web/20261221095650/https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+    },
     {
         date: "2026-12-19",
         title: "Konami breach impacts up to 2.24 million accounts",
