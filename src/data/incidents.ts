@@ -83,6 +83,7 @@ export const COMPANY = {
     HUGGING_FACE: "Hugging Face",
     IRHYTHM_TECHNOLOGIES: "iRhythm Technologies",
     IRIS_OHYAMA: "Iris Ohyama",
+    IVANTI: "Ivanti",
     JERA: "JERA",
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
@@ -169,6 +170,7 @@ export const COMPANY = {
     WOOLWORTHS: "Woolworths",
     WORKOS: "WorkOS",
     WYNDHAM: "Wyndham",
+    YAZIO: "Yazio",
     YORK_UNIVERSITY: "York University",
     ZOOM: "Zoom",
 } as const;
@@ -191,6 +193,13 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-22",
+        title: "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+        company: COMPANY.IVANTI,
+        description: "Ivanti suspended all IT Service Management cloud environments after an AI-powered cyberattack first affected the Washington data center region. The attacker used harvested credentials to target customer environments and succeeded in at least one instance",
+        sourceUrl: "https://web.archive.org/web/20261222111611/https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    },
+    {
         date: "2026-12-21",
         title: "Coinbase data breach exposes customer KYC verification information",
         company: COMPANY.COINBASE,
@@ -211,6 +220,13 @@ export const incidents: Incident[] = [
         company: COMPANY.GUITAR_CENTER,
         description: "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data",
         sourceUrl: "https://web.archive.org/web/20261221095650/https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+    },
+    {
+        date: "2026-12-21",
+        title: "Yazio data breach exposes personal data of 26.5 million users",
+        company: COMPANY.YAZIO,
+        description: "Yazio suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users",
+        sourceUrl: "https://web.archive.org/web/20261222142539/https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
     },
     {
         date: "2026-12-19",
