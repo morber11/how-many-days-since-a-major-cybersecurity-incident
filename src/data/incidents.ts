@@ -37,6 +37,7 @@ export const COMPANY = {
     CHECK_POINT: "Check Point",
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
+    CITY_OF_OMAHA: "City of Omaha",
     CITY_OF_OSAKA: "City of Osaka",
     COINBASE: "Coinbase",
     COLDCARD: "Coldcard",
@@ -88,6 +89,7 @@ export const COMPANY = {
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
+    KFC_JAPAN: "KFC Japan",
     KONAMI: "Konami",
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
@@ -140,6 +142,7 @@ export const COMPANY = {
     SHIPMONK: "ShipMonk",
     SILENTAIR: "SilentAir",
     SOGO_HK: "Sogo",
+    SOMPO_JAPAN: "Sompo Japan Insurance",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
@@ -193,11 +196,32 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-24",
+        title: "KFC Japan data breach affects up to 17.45 million customers",
+        company: COMPANY.KFC_JAPAN,
+        description: "KFC Japan said hackers breached a third-party cloud-based data analytics service used by the company. The intrusion exposed personal information belonging to users of the KFC app, affecting up to 17.45 million customers",
+        sourceUrl: "https://web.archive.org/web/20261224140611/https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    },
+    {
+        date: "2026-12-23",
+        title: "Ransomware attack on City of Omaha steals data of nearly 500000 residents",
+        company: COMPANY.CITY_OF_OMAHA,
+        description: "The City of Omaha confirmed a ransomware attack in which hackers stole data related to nearly 500000 residents. The city said it is being extorted by the attackers",
+        sourceUrl: "https://web.archive.org/web/20261224081435/https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    },
+    {
         date: "2026-12-22",
         title: "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
         company: COMPANY.IVANTI,
         description: "Ivanti suspended all IT Service Management cloud environments after an AI-powered cyberattack first affected the Washington data center region. The attacker used harvested credentials to target customer environments and succeeded in at least one instance",
         sourceUrl: "https://web.archive.org/web/20261222111611/https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    },
+    {
+        date: "2026-12-22",
+        title: "Sompo Japan breach exposes up to 27.6 million customer records",
+        company: COMPANY.SOMPO_JAPAN,
+        description: "Sompo Japan Insurance disclosed a cybersecurity incident involving third-party service provider Scala Communications. Hackers breached i-entry, a customer survey system, potentially exposing up to 27.57 million customer data records",
+        sourceUrl: "https://web.archive.org/web/20261224141254/https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
     },
     {
         date: "2026-12-21",
