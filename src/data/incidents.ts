@@ -37,6 +37,7 @@ export const COMPANY = {
     CHECK_POINT: "Check Point",
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
+    CITY_OF_OMAHA: "City of Omaha",
     CITY_OF_OSAKA: "City of Osaka",
     COINBASE: "Coinbase",
     COLDCARD: "Coldcard",
@@ -88,6 +89,7 @@ export const COMPANY = {
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
+    KFC_JAPAN: "KFC Japan",
     KONAMI: "Konami",
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
@@ -108,6 +110,7 @@ export const COMPANY = {
     NESTLE: "Nestlé",
     NETSCALAR: "NetScalar",
     NEW_BALANCE_JAPAN: "New Balance Japan",
+    NHG_HEALTH: "NHG Health",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -140,6 +143,7 @@ export const COMPANY = {
     SHIPMONK: "ShipMonk",
     SILENTAIR: "SilentAir",
     SOGO_HK: "Sogo",
+    SOMPO: "Sompo",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
@@ -192,6 +196,34 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-24",
+        title: "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        company: COMPANY.KFC_JAPAN,
+        description: "Hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users",
+        sourceUrl: "https://web.archive.org/web/20261225140605/https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    },
+    {
+        date: "2026-12-24",
+        title: "Singapore healthcare data breach impacts 1.1 million people",
+        company: COMPANY.NHG_HEALTH,
+        description: "Singapore's NHG Health disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack",
+        sourceUrl: "https://web.archive.org/web/20261225140605/https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    },
+    {
+        date: "2026-12-23",
+        title: "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+        company: COMPANY.SOMPO,
+        description: "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications, putting up to 27.57 million Sompo records at risk",
+        sourceUrl: "https://web.archive.org/web/20261225140623/https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+    },
+    {
+        date: "2026-12-23",
+        title: "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+        company: COMPANY.CITY_OF_OMAHA,
+        description: "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city's nearly 500,000 residents",
+        sourceUrl: "https://web.archive.org/web/20261225140605/https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    },
     {
         date: "2026-12-22",
         title: "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
