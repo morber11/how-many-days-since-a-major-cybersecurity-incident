@@ -23,6 +23,7 @@ export const COMPANY = {
     BEGET: "Beget",
     BELL_CANADA: "Bell Canada",
     BINANCE: "Binance",
+    BLACKBOARD: "Blackboard",
     BORDEAUX_UNIVERSITY_HOSPITAL: "Bordeaux University Hospital",
     BOSTON_SCIENTIFIC: "Boston Scientific",
     BRAZILIAN_GOVERNMENT: "Brazilian Government",
@@ -88,6 +89,7 @@ export const COMPANY = {
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KEPCO: "Korea Electric Power Corporation",
+    KFC_JAPAN: "KFC Japan",
     KONAMI: "Konami",
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
@@ -108,6 +110,7 @@ export const COMPANY = {
     NESTLE: "Nestlé",
     NETSCALAR: "NetScalar",
     NEW_BALANCE_JAPAN: "New Balance Japan",
+    NHG_HEALTH: "NHG Health",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -192,6 +195,27 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-26",
+        title: "Blackboard takes its learning platform offline worldwide over security incident",
+        company: COMPANY.BLACKBOARD,
+        description: "Blackboard took its learning platform offline worldwide on 26 December 2026 following a security incident affecting Blackboard LMS. The shutdown cut universities off from course materials, hitting students at KU Leuven, Antwerp and Hasselt in Belgium during exam study weeks",
+        sourceUrl: "https://web.archive.org/web/20261226132012/https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+    },
+    {
+        date: "2026-12-24",
+        title: "Singapore healthcare data breach impacts 1.1 million people",
+        company: COMPANY.NHG_HEALTH,
+        description: "NHG Health disclosed a data breach affecting approximately 1.1 million people, and Singapore's health minister said threat actors may have used AI tools in the attack",
+        sourceUrl: "https://web.archive.org/web/20261226134115/https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    },
+    {
+        date: "2026-12-24",
+        title: "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        company: COMPANY.KFC_JAPAN,
+        description: "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users",
+        sourceUrl: "https://web.archive.org/web/20261226134056/https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    },
     {
         date: "2026-12-22",
         title: "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
