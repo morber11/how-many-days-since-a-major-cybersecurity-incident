@@ -119,6 +119,7 @@ export const COMPANY = {
     ONEPASSWORD: "1Password",
     OPTIMIZELY: "Optimizely",
     ORIGIN_ENERGY: "Origin Energy",
+    ORLANDO_HEALTH: "Orlando Health",
     OSAIC_WEALTH: "Osaic Wealth",
     PACIFIC_BLUE_CROSS: "Pacific Blue Cross",
     PHP: "PHP",
@@ -144,6 +145,7 @@ export const COMPANY = {
     SOMPO_JAPAN_INSURANCE: "Sompo Japan Insurance",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
+    SPRINGER_NATURE: "Springer Nature",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
     THE_VATICAN: "The Vatican",
     TIMES_CAR: "Times Car",
@@ -195,6 +197,27 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-27",
+        title: "Cyberattack disrupts access to Springer Nature publications worldwide",
+        company: COMPANY.SPRINGER_NATURE,
+        description: "Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific publications, manuscript submissions and peer-review services worldwide. The company said its internal teams were working with external cybersecurity specialists to assess the scope of the incident",
+        sourceUrl: "https://web.archive.org/web/20261227132708/https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
+    },
+    {
+        date: "2026-12-26",
+        title: "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        company: COMPANY.ORLANDO_HEALTH,
+        description: "Florida healthcare system Orlando Health confirmed that recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. The organization began taking systems offline on the evening of December 20 to protect patients",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-26",
+        title: "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        company: COMPANY.COINBASE,
+        description: "Cryptocurrency exchange Coinbase confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. The company said the bug has been patched and that customer funds were not affected",
+        sourceUrl: "https://web.archive.org/web/20261227082518/https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    },
     {
         date: "2026-12-23",
         title: "Hacking of Total Waste Solutions exposes data of 143 Belgian municipalities",
