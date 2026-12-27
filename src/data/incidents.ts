@@ -87,6 +87,7 @@ export const COMPANY = {
     JERA: "JERA",
     JETBRAINS: "JetBrains",
     JFROG_ARTIFACTORY: "JFrog Artifactory",
+    KANSAS_DEPARTMENT_OF_LABOR: "Kansas Department of Labor",
     KEPCO: "Korea Electric Power Corporation",
     KONAMI: "Konami",
     KOREA_POST: "Korea Post",
@@ -140,12 +141,14 @@ export const COMPANY = {
     SHIPMONK: "ShipMonk",
     SILENTAIR: "SilentAir",
     SOGO_HK: "Sogo",
+    SOMPO_JAPAN_INSURANCE: "Sompo Japan Insurance",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
     THE_VATICAN: "The Vatican",
     TIMES_CAR: "Times Car",
     TOR: "Tor Project",
+    TOTAL_WASTE_SOLUTIONS: "Total Waste Solutions",
     TOWER_RECORDS_ONLINE: "Tower Records Online",
     TRANSNET: "Transnet Port Terminals",
     TRANSPORT_FOR_LONDON: "Transport for London",
@@ -193,11 +196,39 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-23",
+        title: "Hacking of Total Waste Solutions exposes data of 143 Belgian municipalities",
+        company: COMPANY.TOTAL_WASTE_SOLUTIONS,
+        description: "Names, addresses, dates of birth, national register numbers and identity card numbers were compromised after hackers targeted the software provider used by Belgian local authorities. Flemish authorities listed 143 affected municipalities",
+        sourceUrl: "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-23",
+        title: "Cyberattack disables servers at 13 of 14 banks and financial institutions in Bangladesh",
+        company: COMPANY.MULTIPLE,
+        description: "Bangladesh Bank inspection teams found servers at 13 of the 14 targeted banks and financial institutions were non-functional following recent cyberattacks. Some institutions have begun partially restoring digital services",
+        sourceUrl: "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-23",
+        title: "Kansas declares disaster emergency after AI-driven cyberattack on labor department",
+        company: COMPANY.KANSAS_DEPARTMENT_OF_LABOR,
+        description: "Governor Laura Kelly proclaimed a state of disaster emergency after an AI-driven cyberattack on the Kansas Department of Labor. The declaration and executive order suspend certain rules to support the state response",
+        sourceUrl: "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/", // TODO: archive manually
+    },
+    {
         date: "2026-12-22",
         title: "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
         company: COMPANY.IVANTI,
         description: "Ivanti suspended all IT Service Management cloud environments after an AI-powered cyberattack first affected the Washington data center region. The attacker used harvested credentials to target customer environments and succeeded in at least one instance",
         sourceUrl: "https://web.archive.org/web/20261222111611/https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    },
+    {
+        date: "2026-12-22",
+        title: "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+        company: COMPANY.SOMPO_JAPAN_INSURANCE,
+        description: "The breach involved a customer survey system operated by third-party provider Scala Communications and may have exposed up to 27.57 million customer data records",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/", // TODO: archive manually
     },
     {
         date: "2026-12-21",
