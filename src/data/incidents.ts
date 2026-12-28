@@ -37,6 +37,7 @@ export const COMPANY = {
     CHECK_POINT: "Check Point",
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
+    CITY_OF_OMAHA: "City of Omaha",
     CITY_OF_OSAKA: "City of Osaka",
     COINBASE: "Coinbase",
     COLDCARD: "Coldcard",
@@ -89,6 +90,7 @@ export const COMPANY = {
     JFROG_ARTIFACTORY: "JFrog Artifactory",
     KANSAS_DEPARTMENT_OF_LABOR: "Kansas Department of Labor",
     KEPCO: "Korea Electric Power Corporation",
+    KFC_JAPAN: "KFC Japan",
     KONAMI: "Konami",
     KOREA_POST: "Korea Post",
     LA_POSTE: "La Poste Group",
@@ -109,6 +111,7 @@ export const COMPANY = {
     NESTLE: "Nestlé",
     NETSCALAR: "NetScalar",
     NEW_BALANCE_JAPAN: "New Balance Japan",
+    NHG_HEALTH: "NHG Health",
     NIHON_KOTSU: "Nihon Kotsu",
     NIKKEI: "Nikkei",
     NITORI: "Nitori",
@@ -198,25 +201,25 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
-        date: "2026-12-27",
-        title: "Cyberattack disrupts access to Springer Nature publications worldwide",
-        company: COMPANY.SPRINGER_NATURE,
-        description: "Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific publications, manuscript submissions and peer-review services worldwide. The company said its internal teams were working with external cybersecurity specialists to assess the scope of the incident",
-        sourceUrl: "https://web.archive.org/web/20261227132708/https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
-    },
-    {
-        date: "2026-12-26",
-        title: "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-        company: COMPANY.ORLANDO_HEALTH,
-        description: "Florida healthcare system Orlando Health confirmed that recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. The organization began taking systems offline on the evening of December 20 to protect patients",
-        sourceUrl: "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/", // TODO: archive manually
-    },
-    {
         date: "2026-12-26",
         title: "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
         company: COMPANY.COINBASE,
-        description: "Cryptocurrency exchange Coinbase confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. The company said the bug has been patched and that customer funds were not affected",
+        description: "Threat actors exploited a vulnerability in the Coinbase platform on Christmas Day to steal corporate funds following reports of over 86 million in suspicious cryptocurrency withdrawals",
         sourceUrl: "https://web.archive.org/web/20261227082518/https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    },
+    {
+        date: "2026-12-24",
+        title: "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        company: COMPANY.KFC_JAPAN,
+        description: "Hackers breached a third-party cloud-based data analytics service used by KFC Japan, exposing personal information belonging to KFC app users",
+        sourceUrl: "https://web.archive.org/web/20261227082558/https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    },
+    {
+        date: "2026-12-24",
+        title: "Singapore healthcare data breach impacts 1.1 million people",
+        company: COMPANY.NHG_HEALTH,
+        description: "NHG Health disclosed a data breach affecting approximately 1.1 million people, with potentially accessed information including names, contact details, national identification numbers, ages and administrative codes. Singapore's health minister indicated that threat actors may have used AI tools in the attack",
+        sourceUrl: "https://web.archive.org/web/20261227075448/https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
     },
     {
         date: "2026-12-23",
@@ -238,6 +241,13 @@ export const incidents: Incident[] = [
         company: COMPANY.KANSAS_DEPARTMENT_OF_LABOR,
         description: "Governor Laura Kelly proclaimed a state of disaster emergency after an AI-driven cyberattack on the Kansas Department of Labor. The declaration and executive order suspend certain rules to support the state response",
         sourceUrl: "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-23",
+        title: "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+        company: COMPANY.CITY_OF_OMAHA,
+        description: "The government of Omaha, Nebraska confirmed it is being extorted by hackers who stole data related to the city's nearly 500,000 residents amid a raft of incidents affecting local governments across the US",
+        sourceUrl: "https://web.archive.org/web/20261227101604/https://therecord.media/omaha-cyberattack-ransomware-nebraska",
     },
     {
         date: "2026-12-22",
