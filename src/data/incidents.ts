@@ -23,6 +23,7 @@ export const COMPANY = {
     BEGET: "Beget",
     BELL_CANADA: "Bell Canada",
     BINANCE: "Binance",
+    BLACKBOARD: "Blackboard",
     BORDEAUX_UNIVERSITY_HOSPITAL: "Bordeaux University Hospital",
     BOSTON_SCIENTIFIC: "Boston Scientific",
     BRAZILIAN_GOVERNMENT: "Brazilian Government",
@@ -37,6 +38,7 @@ export const COMPANY = {
     CHECK_POINT: "Check Point",
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
+    CITY_OF_KRAKOW: "City of Krakow",
     CITY_OF_OMAHA: "City of Omaha",
     CITY_OF_OSAKA: "City of Osaka",
     COINBASE: "Coinbase",
@@ -147,6 +149,7 @@ export const COMPANY = {
     SOMPO_JAPAN_INSURANCE: "Sompo Japan Insurance",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
+    SPRINGER_NATURE: "Springer Nature",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
     THE_VATICAN: "The Vatican",
     TIMES_CAR: "Times Car",
@@ -199,11 +202,32 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-28",
+        title: "Cyberattack on Krakow disrupts parking payments and municipal services",
+        company: COMPANY.CITY_OF_KRAKOW,
+        description: "A cyberattack on city hall in Krakow, Poland's second-largest city, disrupted most of the municipal administration's electronic services. Residents were left struggling to obtain official documents, make payments and access public transportation services",
+        sourceUrl: "https://web.archive.org/web/20261228130613/https://therecord.media/krakow-poland-cyberattack-outages",
+    },
+    {
+        date: "2026-12-27",
+        title: "Springer Nature takes digital platforms offline after cyberattack",
+        company: COMPANY.SPRINGER_NATURE,
+        description: "Academic publishing giant Springer Nature has taken several digital platforms offline following a cybersecurity incident, disrupting access to scientific publications, manuscript submissions and peer-review services worldwide. The company said it was working with external cybersecurity specialists to assess the scope",
+        sourceUrl: "https://web.archive.org/web/20261228123405/https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
+    },
+    {
         date: "2026-12-26",
         title: "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
         company: COMPANY.COINBASE,
         description: "Threat actors exploited a vulnerability in the Coinbase platform on Christmas Day to steal corporate funds following reports of over 86 million in suspicious cryptocurrency withdrawals",
         sourceUrl: "https://web.archive.org/web/20261227082518/https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    },
+    {
+        date: "2026-12-26",
+        title: "Blackboard takes learning platform offline worldwide over security incident",
+        company: COMPANY.BLACKBOARD,
+        description: "Blackboard took its learning platform offline worldwide on 26 December 2026 while investigating a security incident affecting Blackboard LMS. The shutdown cut universities off from course materials held in the system and hit students at KU Leuven, Antwerp and Hasselt in Belgium",
+        sourceUrl: "https://web.archive.org/web/20261228092247/https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
     },
     {
         date: "2026-12-24",
