@@ -23,6 +23,7 @@ export const COMPANY = {
     BEGET: "Beget",
     BELL_CANADA: "Bell Canada",
     BINANCE: "Binance",
+    BLACKBOARD: "Blackboard",
     BORDEAUX_UNIVERSITY_HOSPITAL: "Bordeaux University Hospital",
     BOSTON_SCIENTIFIC: "Boston Scientific",
     BRAZILIAN_GOVERNMENT: "Brazilian Government",
@@ -37,6 +38,7 @@ export const COMPANY = {
     CHECK_POINT: "Check Point",
     CHICK_FIL_A: "Chick-fil-A",
     CIA: "CIA",
+    CITRIX: "Citrix",
     CITY_OF_OMAHA: "City of Omaha",
     CITY_OF_OSAKA: "City of Osaka",
     COINBASE: "Coinbase",
@@ -147,6 +149,7 @@ export const COMPANY = {
     SOMPO_JAPAN_INSURANCE: "Sompo Japan Insurance",
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
+    SPRINGER_NATURE: "Springer Nature",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
     THE_VATICAN: "The Vatican",
     TIMES_CAR: "Times Car",
@@ -198,6 +201,27 @@ export interface Incident {
 // is always treated as the most recent incident
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
+    {
+        date: "2026-12-29",
+        title: "Citrix discloses breach of Endpoint Management cloud service after attackers stole customer data",
+        company: COMPANY.CITRIX,
+        description: "Attackers breached Citrix Endpoint Management cloud service on December 24 and stole customer data including credentials and API keys. The intrusion exploited an Apache Axis vulnerability and affected some customers, prompting Citrix to urge all cloud customers to rotate credentials. The company said it was treating every credential and key stored in the service for an affected customer as exposed",
+        sourceUrl: "https://web.archive.org/web/20261229151556/https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html",
+    },
+    {
+        date: "2026-12-28",
+        title: "Springer Nature takes systems offline after cyberattack disrupts scientific publications",
+        company: COMPANY.SPRINGER_NATURE,
+        description: "Academic publishing giant Springer Nature took some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. The incident disrupted access to scientific publications, manuscript submissions and peer-review services worldwide",
+        sourceUrl: "https://web.archive.org/web/20261229151634/https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    },
+    {
+        date: "2026-12-28",
+        title: "Blackboard confirms security breach behind global LMS outage",
+        company: COMPANY.BLACKBOARD,
+        description: "Blackboard confirmed it took its Learning Management System service offline after a security breach that impacted some customer environments. The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company's US government cloud",
+        sourceUrl: "https://web.archive.org/web/20261229151655/https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    },
     {
         date: "2026-12-26",
         title: "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
