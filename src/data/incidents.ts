@@ -75,6 +75,7 @@ export const COMPANY = {
     FOSS_JQWIK: "FOSS/jqwik",
     FOXCONN: "Foxconn",
     FRAMEWORK: "Framework",
+    FRENCH_GOVERNMENT: "French Government",
     FRENCH_NATIONAL_BLOOD_SERVICE: "French national blood service",
     FUGAKU: "Fugaku supercomputer (RIKEN)",
     FULLERTON_HEALTH: "Fullerton Health",
@@ -140,6 +141,7 @@ export const COMPANY = {
     RACKSPACE: "Rackspace",
     RADNET: "RadNet",
     RADWARE: "Radware",
+    RED_HAT: "Red Hat",
     REDSYS: "Redsys",
     REVOLUT: "Revolut",
     RUST: "Rust",
@@ -154,6 +156,7 @@ export const COMPANY = {
     SONICWALL: "Sonicwall",
     SONY_NETWORK_COMMUNICATIONS: "Sony Network Communications",
     SPRINGER_NATURE: "Springer Nature",
+    SYNLAB: "SYNLAB",
     TEXAS_STATE_GOVERNMENT: "Texas State Government",
     THE_VATICAN: "The Vatican",
     TIMES_CAR: "Times Car",
@@ -183,6 +186,7 @@ export const COMPANY = {
     WOOLWORTHS: "Woolworths",
     WORKOS: "WorkOS",
     WYNDHAM: "Wyndham",
+    WYOMING_STATE_GOVERNMENT: "Wyoming State Government",
     YAZIO: "Yazio",
     YORK_UNIVERSITY: "York University",
     ZOOM: "Zoom",
@@ -206,6 +210,13 @@ export interface Incident {
 // run npm `run sort` to sort automatically
 export const incidents: Incident[] = [
     {
+        date: "2026-12-31",
+        title: "France takes state websites offline following cyber intrusion",
+        company: COMPANY.FRENCH_GOVERNMENT,
+        description: "The French government took its tax website offline and suspended driver's license applications following a cyber intrusion, amid an unprecedented wave of cyberattacks disrupting public services",
+        sourceUrl: "https://web.archive.org/web/20261231143607/https://therecord.media/france-cyberattacks-website-offline",
+    },
+    {
         date: "2026-12-30",
         title: "Apache Software Foundation discloses breach, resets credentials",
         company: COMPANY.APACHE_SOFTWARE_FOUNDATION,
@@ -227,6 +238,13 @@ export const incidents: Incident[] = [
         sourceUrl: "https://web.archive.org/web/20261230073139/https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
     },
     {
+        date: "2026-12-30",
+        title: "SYNLAB France confirms cyberattack exposing medical and banking data",
+        company: COMPANY.SYNLAB,
+        description: "The laboratory network, which operates nearly 400 medical testing laboratories across France, confirmed a cyberattack that stole patient health data, home addresses, Social Security numbers, and banking information",
+        sourceUrl: "https://web.archive.org/web/20261231144522/https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+    },
+    {
         date: "2026-12-29",
         title: "Citrix discloses breach of Endpoint Management cloud service after attackers stole customer data",
         company: COMPANY.CITRIX,
@@ -239,6 +257,20 @@ export const incidents: Incident[] = [
         company: COMPANY.GOOGLE,
         description: "An attacker exploited a vulnerability involving an employee credential to breach a standalone cloud testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The intrusion took place on December 24 and 25, 2026",
         sourceUrl: "https://web.archive.org/web/20261230063153/https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    },
+    {
+        date: "2026-12-29",
+        title: "Wyoming declares state of emergency following flood of cyberattacks",
+        company: COMPANY.WYOMING_STATE_GOVERNMENT,
+        description: "Governor Mark Gordon declared a state of emergency after multiple cyberattacks disrupted state services and forced government websites, including those of the governor's and secretary of state's offices, to be taken down",
+        sourceUrl: "https://web.archive.org/web/20261231125709/https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    },
+    {
+        date: "2026-12-29",
+        title: "Red Hat takes Ansible Galaxy offline following security breach",
+        company: COMPANY.RED_HAT,
+        description: "Red Hat took its Ansible Galaxy community hub offline after an attacker exploited a zero-day flaw to run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs",
+        sourceUrl: "https://web.archive.org/web/20261231144649/https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
     },
     {
         date: "2026-12-28",
