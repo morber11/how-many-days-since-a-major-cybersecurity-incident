@@ -128,6 +128,7 @@ export const COMPANY = {
     ONEPASSWORD: "1Password",
     OPTIMIZELY: "Optimizely",
     ORIGIN_ENERGY: "Origin Energy",
+    ORLANDO_HEALTH: "Orlando Health",
     OSAIC_WEALTH: "Osaic Wealth",
     OSCAR_HEALTH: "Oscar Health",
     PACIFIC_BLUE_CROSS: "Pacific Blue Cross",
@@ -178,6 +179,7 @@ export const COMPANY = {
     US_CYBERSECURITY_AND_INFRASTRUCTURE_SECURITY_AGENCY: "U.S. Cybersecurity and Infrastructure Security Agency (CISA)",
     US_DEPARTMENT_OF_AGRICULTURE: "U.S. Department of Agriculture",
     US_DEPARTMENT_OF_JUSTICE: "U.S. Department of Justice",
+    VAIL_RESORTS: "Vail Resorts",
     VALVE: "Valve",
     VANDERBILT_UNIVERSITY: "Vanderbilt University",
     VARIOUS: "Various",
@@ -189,6 +191,7 @@ export const COMPANY = {
     WYOMING_STATE_GOVERNMENT: "Wyoming State Government",
     YAZIO: "Yazio",
     YORK_UNIVERSITY: "York University",
+    ZOHO: "Zoho",
     ZOOM: "Zoom",
 } as const;
 
@@ -215,6 +218,34 @@ export const incidents: Incident[] = [
         company: COMPANY.FRENCH_GOVERNMENT,
         description: "The French government took its tax website offline and suspended driver's license applications following a cyber intrusion, amid an unprecedented wave of cyberattacks disrupting public services",
         sourceUrl: "https://web.archive.org/web/20261231143607/https://therecord.media/france-cyberattacks-website-offline",
+    },
+    {
+        date: "2026-12-31",
+        title: "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        company: COMPANY.VAIL_RESORTS,
+        description: "The Inception extortion gang published stolen data from Vail Resorts, leaking nearly 9 million email addresses and other personal information of 8.9 million guests",
+        sourceUrl: "https://web.archive.org/web/20270101110941/https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    },
+    {
+        date: "2026-12-31",
+        title: "Zoho confirms data breach after hackers compromise employee accounts",
+        company: COMPANY.ZOHO,
+        description: "Hackers compromised two employee accounts through social engineering and used them to copy customer information from Zoho's systems. No login credentials, payment card numbers or bank account details were stolen",
+        sourceUrl: "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/", // TODO: archive manually
+    },
+    {
+        date: "2026-12-31",
+        title: "European banks shut off online services as cyberattacks surge",
+        company: COMPANY.MULTIPLE,
+        description: "At least 18 banks in six European countries restricted their online services over the past two weeks. Some followed security breaches while others were precautionary amid concerns about AI-enabled cyberattacks disrupting the financial sector",
+        sourceUrl: "https://web.archive.org/web/20270101033648/https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    },
+    {
+        date: "2026-12-31",
+        title: "ARTEX cyberattack disrupts IT systems at 28 Orlando Health hospitals",
+        company: COMPANY.ORLANDO_HEALTH,
+        description: "Orlando Health took select IT systems offline on December 20, 2026, after a cyberattack involving the ARTEX AI-enabled hacking tool. The provider operates 28 hospitals across Florida, Alabama and Puerto Rico",
+        sourceUrl: "https://web.archive.org/web/20270101084313/https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
     },
     {
         date: "2026-12-30",
